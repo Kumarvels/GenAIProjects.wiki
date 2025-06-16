@@ -1,4 +1,4 @@
-# # Generative AI: Pioneering New Solutions with LLMs and Advanced Workflows
+# # New Solutions with LLMs and Advanced Workflows
 
 ## 1. Introduction to Generative AI
 
